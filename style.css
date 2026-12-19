@@ -1,0 +1,92 @@
+:root {
+  --bg-light: #fbfaf7;
+  --bg-dark: #15171a;
+  --text-light: #1f2328;
+  --text-dark: #e6e6e3;
+  --muted-light: #5b6168;
+  --muted-dark: #a3a8ad;
+  --accent-light: #8a1c2b;
+  --accent-dark: #f08a96;
+  --rule-light: #e3e0d8;
+  --rule-dark: #2c3035;
+
+  --bg: var(--bg-light);
+  --text: var(--text-light);
+  --muted: var(--muted-light);
+  --accent: var(--accent-light);
+  --rule: var(--rule-light);
+
+  @media (prefers-color-scheme: dark) {
+    --bg: var(--bg-dark);
+    --text: var(--text-dark);
+    --muted: var(--muted-dark);
+    --accent: var(--accent-dark);
+    --rule: var(--rule-dark);
+  }
+
+  color-scheme: light dark;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+.lang { float: right; font-size: 0.9rem; margin: 0; }
+
+header h1 {
+  font-size: 2.2rem;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+  letter-spacing: -0.01em;
+}
+
+.headline { color: var(--muted); margin: 0 0 1rem; font-size: 1.05rem; }
+
+.ids {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.95rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 { font-size: 1rem; margin: 1.5rem 0 0.5rem; }
+
+ul.list { padding-left: 1.2rem; }
+ul.list li { margin-bottom: 0.5rem; }
+
+.pubs { list-style: none; padding: 0; }
+.pubs li { margin-bottom: 0.9rem; }
+.pubs .venue, .meta { color: var(--muted); font-size: 0.93rem; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
